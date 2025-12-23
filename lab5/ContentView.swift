@@ -1,24 +1,9 @@
-//
-//  ContentView.swift
-//  lab5
-//
-//  Created by Julia on 21.12.2025.
-//
+
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        PokemonListView()
     }
-}
-
-#Preview {
-    ContentView()
 }
